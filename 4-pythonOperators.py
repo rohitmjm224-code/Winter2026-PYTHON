@@ -10,3 +10,20 @@ value = 7
 print(value)
 value -= 2
 print(value)
+
+
+# 3. Comparision Operators
+p1 = 18
+p2 = 45
+print(p1 > p2)
+print(p1 < p2)
+
+
+# 4. Logical Operators
+x1 = 5
+x2 = 10
+x3 = 15
+x4 = 20
+
+print("And Result :", x1 < x2 and x3 < x4)
+print("OR Result :", x1 > x2 or x3 > x4)
