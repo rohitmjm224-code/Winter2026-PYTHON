@@ -27,3 +27,13 @@ x4 = 20
 
 print("And Result :", x1 < x2 and x3 < x4)
 print("OR Result :", x1 > x2 or x3 > x4)
+
+
+# 5. Identity Operator
+m1 = 100
+m2 = 10
+print(m1 is m2)
+
+
+# 6. Membership Operator
+print("Check 'e' in 'mango':", 'e' in 'mango')  # here you can also use the keyword 'not in'
