@@ -16,3 +16,6 @@ print("Proper Letter:", text1.title().strip())
 
 # Lower Case:
 print("Small Letter:", text1.lower().strip())
+
+# Word Replacing:
+print("replace 'hello' with 'hey':",text1.replace("hello","hey").strip())
