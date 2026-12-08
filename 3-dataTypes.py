@@ -69,9 +69,3 @@ print(type(number))
 numbers = frozenset([1, 2, 2, 3, 4, 5])
 print(numbers)
 print(type(numbers))
-
-
-# 7. None Type - No value
-remarks = None
-print(remarks)
-print(type(remarks))
